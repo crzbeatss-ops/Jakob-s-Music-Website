@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jakob's Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <a href="#maincontent" class="skip-link">Skip to main content</a>
+
+
+  <header>
+    <div class="logo">
+      <a href="index.html">
+        <img src="musiclogo.png" alt="Jakob's Logo">
+      </a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="contrastToggle">Toggle High Contrast</button>
+  </header>
+
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to My Portfolio</h1>
+      <h2>Exploring Music, Design & Creativity</h2>
+      <p>Hi, I'm Jakob I produce beats, compose music, and craft unique sound experiences. Dive into my world of rhythm and design.</p>
+      <a href="music.html" class="cta-button">🎵 Listen to My Music</a>
+    </div>
+  </section>
+
+
+  <main id="maincontent">
+    <section class="intro">
+      <h2 class="section-title">What You'll Find Here</h2>
+      <p style="text-align:center; max-width:700px; margin:0 auto;">
+        This portfolio is a blend of my passions: music production, creative design, and storytelling. 
+        Whether you’re here to explore my tracks, learn about my journey, or connect with me, 
+        you’re in the right place.
+      </p>
+    </section>
+  </main>
+
+
+  <footer>
+    <p>&copy; 2025 Jakob Cruz Zambara. All rights reserved.</p>
+  </footer>
+
+  <!-- High Contrast Script -->
+  <script>
+    // Load saved preference
+    if (localStorage.getItem('highContrast') === 'true') {
+      document.body.classList.add('high-contrast');
+    }
+
+    // Toggle contrast mode
+    const contrastToggle = document.getElementById('contrastToggle');
+    contrastToggle.addEventListener('click', function() {
+      document.body.classList.toggle('high-contrast');
+      localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+    });
+  </script>
+
+</body>
+</html>

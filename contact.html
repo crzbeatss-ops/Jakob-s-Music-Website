@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Jakob's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#maincontent" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="logo">
+      <a href="index.html">
+        <img src="musiclogo.png" alt="Jakob's Logo">
+      </a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="contrastToggle">Toggle High Contrast</button>
+  </header>
+
+  <main id="maincontent">
+    <div class="contact-container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-text">
+        <p>Get in touch with me for collaborations or questions.</p>
+        <div class="contact-links">
+          <a href="mailto:jakob.jcz.cruz@gmail.com">📧 Email Me</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jakob Cruz Zambara. All rights reserved.</p>
+  </footer>
+
+  <script>
+  // Check localStorage for saved preference
+  if (localStorage.getItem('highContrast') === 'true') {
+    document.body.classList.add('high-contrast');
+  }
+
+  const contrastToggle = document.getElementById('contrastToggle');
+  contrastToggle.addEventListener('click', function() {
+    document.body.classList.toggle('high-contrast');
+
+    if (document.body.classList.contains('high-contrast')) {
+      localStorage.setItem('highContrast', 'true');
+    } else {
+      localStorage.setItem('highContrast', 'false');
+    }
+  });
+  </script>
+
+</body>
+</html>

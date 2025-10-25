@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Jakob's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#maincontent" class="skip-link">Skip to main content</a>
+
+ 
+  <header>
+    <div class="logo">
+      <a href="index.html">
+        <img src="musiclogo.png" alt="Jakob's Logo">
+      </a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="contrastToggle">Toggle High Contrast</button>
+  </header>
+
+
+  <section class="hero small-hero">
+    <div class="hero-content">
+      <h1>About Me</h1>
+      <h2>Design • Music • Storytelling</h2>
+    </div>
+  </section>
+
+
+  <main id="maincontent">
+    <section class="about-section">
+      <div class="about-container">
+        <div class="about-text">
+	<h2>My Journey</h2>
+          <p>
+            Hi, I’m Jakob, a creative designer passionate about blending 
+            music, visuals, and storytelling into meaningful 
+            digital experiences.
+          </p>
+          <p>
+            My work lives at the intersection of design and culture, whether 
+            it’s building a website, experimenting with music 
+            production, or exploring visual media. I love projects that 
+            challenge me to think differently and spark new ideas.
+          </p>
+          <p>
+            Outside of design, you’ll often find me making beats, editing 
+            videos, or diving into campy horror films, for inspiration.  
+            Creativity, for me, is about curiosity and fun.
+          </p>
+        </div>
+
+        <div class="about-media">
+          <div class="video-wrapper shadow-lg">
+            <video controls poster="thumbnail.jpg">
+              <source src="video.mp4" type="video/mp4">
+              Your browser does not support video.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<h2>Video By Navie D<h2>
+
+    
+    <section class="skills-section">
+      <h2 class="section-title">What I Do</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>🎨 Design</h3>
+          <p>Clean, modern, and accessible visuals that put storytelling first.</p>
+        </div>
+        <div class="skill-card">
+          <h3>🎵 Music</h3>
+          <p>Experimental beats and projects inspired by sound and culture.</p>
+        </div>
+        <div class="skill-card">
+          <h3>🎥 Media</h3>
+          <p>Creative videos and multimedia with a cinematic edge.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="cta-section">
+      <h2>Let’s Create Together</h2>
+      <p>If you’re interested in collaborating or learning more, feel free to reach out!</p>
+      <a href="contact.html" class="cta-button">Get in Touch</a>
+    </section>
+  </main>
+
+
+  <footer>
+    <p>&copy; 2025 Jakob Cruz Zambara. All rights reserved.</p>
+  </footer>
+
+  
+  <script>
+    // High Contrast toggle persistence
+    if (localStorage.getItem('highContrast') === 'true') {
+      document.body.classList.add('high-contrast');
+    }
+
+    const contrastToggle = document.getElementById('contrastToggle');
+    contrastToggle.addEventListener('click', function() {
+      document.body.classList.toggle('high-contrast');
+      localStorage.setItem('highContrast',
+        document.body.classList.contains('high-contrast') ? 'true' : 'false'
+      );
+    });
+  </script>
+
+</body>
+</html>
